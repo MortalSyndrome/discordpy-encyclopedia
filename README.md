@@ -7,6 +7,8 @@
 ---
 # 📘 The Ultimate `discord.py` Encyclopedia & Cheat Sheet — **Version 2.0**
 
+**English** · [فارسی (Persian)](./README.fa.md)
+
 > **The complete, definitive reference for `discord.py` v2.7.1 — every API, event, class, and feature explained in plain English, with runnable examples for every concept.**  
 > *Written so that a complete beginner can read it once, practise the examples, and build a production‑ready bot.*
 
